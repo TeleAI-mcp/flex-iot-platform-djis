@@ -1,2 +1,3 @@
-# flex-iot-platform-djis
-Automated issue comment bot repository
+# Flex Iot Platform Djis
+
+Automated issue comment bot repository.
